@@ -107,25 +107,6 @@ left: 0;
     color: var(--dark);
 }
 
-@media (max-width: 800px) {
-    .navbar {
-        padding: 20px 5%;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .nav-links {
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 16px;
-    }
-
-    .nav-button {
-        display: none;
-    }
-}
-
 /* =================================
    CINEMATIC HERO SECTION
 ================================= */
@@ -2193,4 +2174,81 @@ body.light-theme .hero-overlay {
             rgba(55, 40, 20, 0.45),
             transparent 65%
         );
+}
+/* MOBILE LAYOUT FIX */
+@media screen and (max-width: 600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .hero {
+        min-height: 100svh;
+        padding: 100px 6% 60px;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding-top: 60px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 11vw, 58px);
+    }
+
+    .about-section,
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    img, video {
+        max-width: 100%;
+    }
+}
+/* FINAL MOBILE RESPONSIVE FIX */
+@media (max-width: 600px) {
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 70px 6%;
+    }
+
+    .adventure-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 10vw, 54px);
+    }
+
+    img,
+    video {
+        max-width: 100%;
+    }
 }

@@ -1,19 +1,5 @@
 
-/* =================================
-   CINEMATIC PRELOADER
-================================= */
 
-window.addEventListener("load", function () {
-
-    const preloader = document.getElementById("preloader");
-
-    setTimeout(function () {
-
-        preloader.classList.add("hide");
-
-    }, 1800);
-
-});
 /* SCROLL PROGRESS BAR */
 
 window.addEventListener("scroll", function () {
